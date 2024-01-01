@@ -3,3 +3,5 @@ v0.4.3c Schematic Diagram
 
 v0.4.3c Bill of Material
 [v0.4.3_bom.xlsx](https://github.com/pohokanapoe/v0.4.3c/files/12267906/v0.4.3_bom.xlsx)
+
+[v0.4.3c doc.zip](https://github.com/pohokanapoe/v0.4.3c/files/13804606/v0.4.3c.doc.zip)
